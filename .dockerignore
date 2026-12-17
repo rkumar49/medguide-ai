@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+medical_memory.db*
+.git/
+data/
+*.md
+view_*.py
+dump_writes.py
+trace_thread.py
