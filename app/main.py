@@ -13,6 +13,7 @@ from openai import OpenAI
 from uuid import uuid4
 from app.config import settings
 from app.agent import graph
+from prometheus_fastapi_instrumentator import Instrumentator
 
 ROOT = Path(__file__).resolve().parent.parent
 app = FastAPI(title='Medical Agent Educational API', version='1.0.0')
@@ -24,6 +25,8 @@ app.add_middleware(
     allow_headers=['Authorization', 'Content-Type', 'X-Conversation-ID'],
 )
 app.mount('/static', StaticFiles(directory=ROOT / 'static'), name='static')
+
+Instrumentator().instrument(app).expose(app, endpoint="/metrics", include_in_schema=False)
 
 # ─── chat_log: timestamped, queryable history independent of LangGraph ───
 log_conn = sqlite3.connect("medical_memory.db", check_same_thread=False)
