@@ -2,6 +2,18 @@
 
 An educational medical assistant with retrieval from the bundled historical Gale Encyclopedia of Medicine (2002, Volume 1 A–B), optional Tavily fallback, image observations, speech input/output, and a vanilla JS web UI.
 
+## 🎥 Demo Video
+
+[▶️ Watch the demo]
+
+
+https://github.com/user-attachments/assets/531e24b1-d68f-4631-975f-ef6f115b4ebb
+
+
+<img width="952" height="404" alt="grafana medguide AI monitoring" src="https://github.com/user-attachments/assets/170878e6-b978-44d5-a5c7-21f14bc10e43" />
+
+
+
 ## Requirements
 Python 3.11 or 3.12; OpenAI, Pinecone, and Tavily API keys; internet connection. This is a tutorial reference implementation, **not** a clinically validated diagnostic system or HIPAA-compliant deployment.
 
